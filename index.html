@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knights of the Ku Klux Klan | Official Membership Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:,">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Emblem_of_the_Ku_Klux_Klan.svg/960px-Emblem_of_the_Ku_Klux_Klan.svg.png" alt="Official Seal" class="seal">
+            <div class="header-text">
+                <h1>Knights of the Ku Klux Klan</h1>
+                <p class="tagline">Established 1865 • Preserving Heritage & Tradition</p>
+            </div>
+        </div>
+        <nav class="site-nav">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="join.html">Join</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>Welcome to the Knights of the Ku Klux Klan</h2>
+            <p class="hero-text">The oldest fraternal organization in America, dedicated to preserving our cultural heritage and traditional values.</p>
+            <a href="join.html" class="cta-btn">Apply for Membership</a>
+        </section>
+
+        <section class="quick-links">
+            <div class="link-card">
+                <h3>About Us</h3>
+                <p>Learn about our mission, principles, and leadership.</p>
+                <a href="about.html">Read More</a>
+            </div>
+            <div class="link-card">
+                <h3>Our History</h3>
+                <p>Explore the rich legacy spanning over 160 years.</p>
+                <a href="history.html">Read More</a>
+            </div>
+            <div class="link-card">
+                <h3>Get Involved</h3>
+                <p>Join our community and make a difference.</p>
+                <a href="join.html">Join Now</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 1865–2025 Knights of the Ku Klux Klan. All Rights Reserved.</p>
+            <p class="disclaimer">This is a satirical parody. Racism is for losers.</p>
+            <ul class="footer-links">
+                <li><a href="about.html">About</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="join.html">Join</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="terms.html">Terms of Service</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- DANCING HITLER + WORKING AIRHORN PAYLOAD (2025-proof) -->
+    <div id="clownModal" class="modal-overlay">
+        <div class="modal-content hitler">
+            <img src="https://images.steamusercontent.com/ugc/394456449923060734/0DE5C52B215A75B1F06CF961B37707E0157DE222/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" alt="dancing hitler" class="dancing-hitler">
+            
+            <!-- Reliable airhorn that actually plays -->
+            <audio id="airhorn" loop preload="auto">
+                <source src="RetardAlert.wav" type="audio/wav">
+            </audio>
+
+            <div class="clown-text-overlay">
+                <h1>YOU ARE A PUSSY <br>BITCH BOY</h1>
+                <p>Get a life.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('klanForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Show the clown screen
+            const modal = document.getElementById('clownModal');
+            modal.classList.add('active');
+
+            // Play the airhorn (will work because user clicked the button)
+            const airhorn = document.getElementById('airhorn');
+            airhorn.volume = 0.9;
+            airhorn.currentTime = 0;
+            airhorn.play().catch(() => {
+                // Fallback: if somehow still blocked, at least show the visuals
+                console.log("Airhorn blocked (rare), but visuals still clowning");
+            });
+        });
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

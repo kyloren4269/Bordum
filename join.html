@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join | Knights of the Ku Klux Klan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:,">
+</head>
+<body>
+
+    <!-- HEADER & NAV -->
+    <header class="site-header">
+        <div class="container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Emblem_of_the_Ku_Klux_Klan.svg/960px-Emblem_of_the_Ku_Klux_Klan.svg.png" alt="Official Seal" class="seal">
+            <div class="header-text">
+                <h1>Knights of the Ku Klux Klan</h1>
+                <p class="tagline">Established 1865 • Preserving Heritage & Tradition</p>
+            </div>
+        </div>
+        <nav class="site-nav">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="join.html" class="active">Join</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN APPLICATION FORM -->
+    <main class="container">
+        <section class="hero-form">
+            <div class="form-card">
+                <h2>Official Membership Application</h2>
+                <p class="subtitle">Secure • Confidential • By Invitation Only</p>
+
+                <form id="klanForm" novalidate>
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="phone">Phone Number (Optional)</label>
+                        <input type="tel" id="phone">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="reason">Why do you wish to join the Knights of the Ku Klux Klan?</label>
+                        <textarea id="reason" rows="6" required placeholder="Be honest… we already know."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <span class="btn-text">Submit Application</span>
+                        <span class="btn-icon">→</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 1865–2025 Knights of the Ku Klux Klan. All Rights Reserved.</p>
+            <p class="disclaimer">This is a satirical parody. Racism is for losers.</p>
+        </div>
+    </footer>
+
+    <!-- CLOWN PAYLOAD -->
+    <div id="clownModal" class="modal-overlay">
+        <div class="modal-content hitler">
+            <img src="https://images.steamusercontent.com/ugc/394456449923060734/0DE5C52B215A75B1F06CF961B37707E0157DE222/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" alt="dancing hitler" class="dancing-hitler">
+
+            <audio id="airhorn" loop preload="auto">
+                <source src="RetardAlert.wav" type="audio/wav">
+                Your browser does not support audio.
+            </audio>
+
+            <div class="clown-text-overlay">
+                <h1>YOU ARE A PUSSY <br>BITCH BOY</h1>
+                <p>Get a life.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('klanForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('clownModal').classList.add('active');
+
+            const audio = document.getElementById('airhorn');
+            audio.volume = 0.9;
+            audio.currentTime = 0;
+            audio.play().catch(() => console.log("Audio blocked – still clowned"));
+        });
+    </script>
+
+</body>
+</html>
